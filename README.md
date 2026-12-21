@@ -67,4 +67,6 @@ Keep physical safety controls and supervision in place. Review the state of the 
 
 Open a [GitHub issue](https://github.com/andrewtryder/ha-iguardstove/issues) for reproducible problems. Removing the integration through **Settings → Devices & services** does not change portal settings, schedules, or the physical stove configuration. After a manual install, remove the integration directory and restart Home Assistant.
 
+If this integration is useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/andrewtryder) or [Ko-fi](https://ko-fi.com/andrewtryder).
+
 This unofficial community project is not affiliated with or endorsed by iGuardStove or iGuardFire. See the [license](LICENSE).
