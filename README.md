@@ -6,6 +6,7 @@ See iGuardStove activity and stove status in Home Assistant, with optional contr
 
 [![Latest release](https://img.shields.io/github/v/release/andrewtryder/ha-iguardstove?style=flat-square)](https://github.com/andrewtryder/ha-iguardstove/releases/latest)
 [![CI on main](https://img.shields.io/github/actions/workflow/status/andrewtryder/ha-iguardstove/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/andrewtryder/ha-iguardstove/actions/workflows/ci.yml)
+[![HA compatibility on main](https://github.com/andrewtryder/ha-iguardstove/actions/workflows/ha-smoketest.yml/badge.svg?branch=main&event=push)](https://github.com/andrewtryder/ha-iguardstove/actions/workflows/ha-smoketest.yml)
 [![License](https://img.shields.io/github/license/andrewtryder/ha-iguardstove?style=flat-square)](LICENSE)
 [![HACS custom integration](https://img.shields.io/badge/HACS-Custom-orange?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-iguardstove&category=integration)
 
